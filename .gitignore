@@ -1,0 +1,9 @@
+out/
+target/
+manifest.mf
+.idea/
+.classpath
+.project
+.settings/
+*.class
+*.jar
